@@ -6,9 +6,6 @@
 
 Цикл из 8 работ по различным архитектурным стилям API — от базового REST до GraphQL и gRPC. Реализованы реальные рабочие серверы, задокументированные в формате OpenAPI/Swagger.
 
-<img width="974" height="473" alt="image" src="https://github.com/user-attachments/assets/75471a11-e5b9-43ca-9c5a-e08822fec338" />
-
-<img width="974" height="491" alt="image" src="https://github.com/user-attachments/assets/5b5608e6-0fa3-412e-abb9-57110e762616" />
 
 
 ## Что сделано
